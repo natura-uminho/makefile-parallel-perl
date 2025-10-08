@@ -1,0 +1,18 @@
+
+ - matar processos que tenham corrido bem para os re-calcular :-) --> fazer Alberto ainda mais feliz
+
+ - suportar acções semânticas em Perl
+
+ - suportar variaveis globais estilo Makefile --> fazer JJ feliz
+
+ - ver o que raio gera o
+Use of uninitialized value in hash element at /state/sanc1/home/ambs/usr/lib/perl5/site_perl//5.8.5/Makefile/Parallel.pm line 596.
+
+Low Priority:
+-------------
+
+ - POD (pmake)
+
+ - POD (pms)
+
+ - Testes...
